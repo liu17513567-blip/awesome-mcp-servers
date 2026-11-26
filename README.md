@@ -475,6 +475,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 > Art and literature services.
 
+- [BaZi Solar Term MCP](https://github.com/liu17513567-blip/bazi-solar-term-mcp) - Deterministic BaZi (Four Pillars of Destiny / 四柱推命 / 八字) astronomical perpetual calendar MCP server with exact universal-UTC 24 solar-term transitions, IANA historical DST rollback, True Solar Time calibration, and an open 100-case LLM accuracy benchmark.
 - <img src="https://openlibrary.org/static/images/openlibrary-logo-tighter.svg" height="14"/> [MCP Open Library](https://github.com/8enSmith/mcp-open-library) - A Model Context Protocol (MCP) server for the Internet Archive's Open Library API that enables AI assistants to search for book and author information.
 
 <br />
